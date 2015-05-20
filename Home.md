@@ -1,6 +1,6 @@
-Welcome to the PerfKitBenchmarker wiki!
-
-[Join the PerfKitConnect group for email discussions](https://groups.google.com/forum/#!forum/perfkitconnect)
+Discussion groups:
+* [Open GitHub issues] (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/issues/new)
+* [Join the PerfKitConnect group for email discussions](https://groups.google.com/forum/#!forum/perfkitconnect)
 
 The following are community discussion decks;
 * [First Community Meeting - December 2014](https://docs.google.com/presentation/d/1nRO9Cfn6ADX3ueSdvCiPP3fk03f7rDDHdzNvofd2zfs/edit#slide=id.g432b0946a_00)
