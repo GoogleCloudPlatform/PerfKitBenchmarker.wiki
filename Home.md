@@ -7,3 +7,8 @@ The following are community discussion decks;
 * [Community meeting #2 - February 2015](https://docs.google.com/presentation/d/1Zr_8hb2z7jDVoQtBGugMEdx-DCDTrwR1E2Iocq_FBi0/edit#slide=id.g60dd38b59_1_0)
 * [Community meeting #3 - March 2015](https://docs.google.com/presentation/d/1UUeDGHorUYtnnwaDQBuTBeYtiEhk4zYuLkbupFkOPS8/edit#slide=id.g60dd38b59_1_0)
 * [Community meeting #4 - May 2015] (https://docs.google.com/presentation/d/1uHpgf3RUPUM2P7CcDm44aBlHJakjnCCDDBbc-9vbENo/edit#slide=id.g60dd38b59_1_0)
+
+The following are talks on PerfKitBenchmarker
+* [PerfKitBenchmarker: A user perspective - Berkley IAP - March 2015] (https://drive.google.com/a/google.com/file/d/0B66A4foojMJtRzRoYjZDRXNDQnc/view)
+* [CERN - April 205]
+* [Hybrid Ops: Managing Your Applications Across Infrastructure Platforms - INTEROP Vegas - May 2015] (http://www.interop.com/lasvegas/scheduler/session/hybrid-ops-managing-your-applications-across-infrastructure-platforms)
