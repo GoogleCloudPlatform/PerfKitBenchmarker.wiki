@@ -1,25 +1,36 @@
 # Adding a new cloud provider
 
-## Requirements and assumptions
-
-The cloud provider must provide a command line tool or
-Python-scriptable API suitable for non-interactive use, including
-appropriate error or status reporting.
-
 This document is currently focused on setup for Linux-based virtual
 machines. TODO(klausw): update for Windows.
+
+## Requirements and assumptions
+
+The cloud provider must provide an automated way to provision
+and configure cloud resources, including appropriate error reporting 
+and status checking.
+
+A command line tool is generally the preferred option. The benchmarker
+will automatically log the command lines as they are executed, and
+users can examine them or reuse them for troubleshooting.
+
+Alternatively, a Python API also works, but is more difficult to troubleshoot
+unless you add detailed logging to ensure that actions are clearly
+visible. Also, new cloud providers should not impose additional
+requirements for users who are not using it, so using nonstandard modules
+will currently require lazy loading or other methods to ensure this. (See issue #373.)
 
 Required tool/API features:
 
 * Create a new VM using a specified boot disk image such as *Ubuntu
   14.04*, and retrieve its assigned IP address(es).
 
-* Create a non-root user (*perfkit*) for Linux VMs:
+* Create a non-root user (default is *perfkit*) for Linux VMs:
   * passwordless SSH access using a provided public key
   * passwordless *sudo* capability
 
 * The guest OS must be able to download data from the Internet, for
-  example to fetch distribution tarballs for benchmarks.
+  example to fetch distribution tarballs for benchmarks. Using proxies
+  is supported.
 
 * Destroy a VM.
 
@@ -56,6 +67,24 @@ As an example, see
 [this commit](https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/commit/d91d7b8678b8590c45d91b7a378e349e0fdb745a)
 which adds support for the DigitalOcean provider.
 
+## General requirements
+
+### Thread safety
+
+The cloud provider implementation including resource management
+must be thread safe. PerfKitExplorer can
+execute multiple benchmarks in parallel, including parallel creation
+and destruction of resources.
+
+### Use default deployments, use flags for tuning.
+
+Deployed VMs and OS images should use default
+performance-related configuration and options so that results match what
+customers would typically experience.
+
+It's ok to add support for opt-in tuning options such as machine type specific
+sysfs configuration, but this should controlled by a flag that is
+off by default, for example `--rackspace_apply_onmetal_ssd_tuning`.
 
 ## Create resource implementation classes
 
@@ -127,7 +156,6 @@ parent resource. This helps ensure that they are consistently cleaned
 up when appropriate. Examples include IP addresses, networks, or
 scratch disks that are not automatically included as part of the base
 VM.
-
 
 ## Package installation support
 
