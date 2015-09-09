@@ -6,7 +6,8 @@ Here is an example use + config...
 
 ./pkb.py --benchmarks=iperf --static_vm_file=Siberia.json
 
-Siberia.json file below ---------------
+Siberia.json file:
+
     [
       {
         "ip_address": "192.168.1.100",
@@ -21,7 +22,6 @@ Siberia.json file below ---------------
         "internal_ip": "10.240.234.189",
       }
     ]
-Siberia.json file above ---------------
 
 You can read more here https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/blob/master/README.md
 
