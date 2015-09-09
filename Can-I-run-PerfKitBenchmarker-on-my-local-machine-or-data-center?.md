@@ -4,7 +4,7 @@ The README.md file has some examples of use.  You can also mix static and provis
 
 Here is an example use + config...
 
-./pkb.py --benchmarks=iperf --static_vm_file=Siberia.json
+    ./pkb.py --benchmarks=iperf --static_vm_file=Siberia.json
 
 Siberia.json file:
 
