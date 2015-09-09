@@ -24,7 +24,7 @@ Siberia.json file above ---------------
 
 You can read more here https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/blob/master/README.md
 
-There are other options you can specify like installing software (or not), using only internal IPs, disk config, etc.   - [(See all the options here) https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/blob/master/perfkitbenchmarker/static_virtual_machine.py]
+There are other options you can specify like installing software (or not), using only internal IPs, disk config, etc.  See all the options here - https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/blob/master/perfkitbenchmarker/static_virtual_machine.py
 
 The full list of options:
 ip_address: The ip address of the vm.
