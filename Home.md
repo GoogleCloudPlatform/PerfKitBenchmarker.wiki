@@ -2,6 +2,9 @@ Discussion groups:
 * [Open GitHub issues] (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/issues/new)
 * [Join the PerfKitConnect group for email discussions](https://groups.google.com/forum/#!forum/perfkitconnect)
 
+FAQ / How Tos:
+* [Whole FAQ] (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/wiki/FAQ)
+
 Design Documents:
 * [Find the links here] (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/wiki/Design-Docs)
 
