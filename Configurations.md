@@ -54,8 +54,7 @@ A second flag, `--config_override` will directly override the config file. It ca
 ```
 ./pkb.py --config_override="cluster_boot.vm_groups.default.vm_count=10" --benchmarks=cluster_boot
 ```
-Finally, any other flags which the user specifies on the command line have the highest priority. For example, specifying the   
-`--machine_type` flag will cause all VM groups to use that machine type, regardless of any other settings.
+Finally, any other flags which the user specifies on the command line have the highest priority. For example, specifying the `--machine_type` flag will cause all VM groups to use that machine type, regardless of any other settings.
 
 ## Result Metadata
 Result metadata has been slightly modified as part of the configuration change (unless the VM group's name is 'default', in which case there is no change).
