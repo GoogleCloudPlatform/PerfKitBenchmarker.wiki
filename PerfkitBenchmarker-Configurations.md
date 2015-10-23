@@ -79,4 +79,25 @@ benchmarks:
       flags:
         iperf_sending_thread_count: 8
 ```
-          
+### Fio with a Static VMs
+```
+static_fio_vms:
+  - &vm1
+    user_name: perfkit
+    ssh_private_key: /absolute/path/to/key
+    ip_address: 1.1.1.1
+    disk_specs:
+      - mount_point: /scratch
+  - &vm2
+    user_name: perfkit
+    ssh_private_key: /absolute/path/to/key
+    ip_address: 2.2.2.2
+    disk_specs:
+      - device_path: /dev/sdb
+
+benchmarks:
+  - fio: {vm_groups: {default: {static_vms: [*vm1]}},
+          flags: {against_device: False}}
+  - fio: {vm_groups: {default: {static_vms: [*vm2]}},
+          flags: {against_device: True}}
+```
