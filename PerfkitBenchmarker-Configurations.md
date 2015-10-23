@@ -39,7 +39,7 @@ Configuration files are written in [YAML](http://www.yaml.org/), and are for the
 ## Specifying Configurations and Precedence Rules
 The most basic way to specify a configuration is to use the `--benchmark_config_file` command line flag. Anything specified in the file will override the default configuration. Here is an example showing how to change the number of VMs created in the `cluster_boot` benchmark:
 ```
-./pkb.py --benchmark_config_file:cluster_boot.yml --benchmarks=cluster_boot
+./pkb.py --benchmark_config_file=cluster_boot.yml --benchmarks=cluster_boot
 ```
 [cluster_boot.yml]
 ```
