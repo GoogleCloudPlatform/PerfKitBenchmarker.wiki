@@ -57,3 +57,15 @@ Finally, any other flags which the user specifies on the command line have the h
 ## Result Metadata
 Result metadata has been slightly modified as part of the configuration change (unless the VM group's name is 'default', in which case there is no change).
 The metadata created by the `DefaultMetadataProvider` is now prefixed by the VM group name. For example, if a VM group's name is 'workers', then all samples will contain `workers_machine_type`, `workers_cloud`, and `workers_zone` metadata. This change was made to enable benchmarks with heterogeneous VM groups.
+
+## Examples
+
+### Cross-Cloud iperf
+```
+iperf:
+  vm_groups:
+    iperf_vm_1:
+      cloud: AWS
+    iperf_vm_2:
+      cloud: GCP
+```
