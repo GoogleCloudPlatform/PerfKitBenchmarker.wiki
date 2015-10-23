@@ -79,7 +79,7 @@ benchmarks:
       flags:
         iperf_sending_thread_count: 8
 ```
-### Fio with a Static VMs
+### Fio with Static VMs
 ```
 static_fio_vms:
   - &vm1
