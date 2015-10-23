@@ -33,8 +33,8 @@ Configuration files are written in [YAML](http://www.yaml.org/), and are for the
     * `static_vms`: A YAML array of Static VM specs. These VMs will be used before
       any Cloud VMs are created. The total number of VMs will still add up to
       the number specified by the `vm_count` key.
-* For valid VM spec keys, see virtual_machine.BaseVmSpec and derived classes.
-* For valid disk spec keys, see disk.BaseDiskSpec and derived classes.
+* For valid VM spec keys, see `virtual_machine.BaseVmSpec` and derived classes.
+* For valid disk spec keys, see `disk.BaseDiskSpec` and derived classes.
 
 ## Specifying Configurations and Precedence Rules
 The most basic way to specify a configuration is to use the `--benchmark_config_file` command line flag. Anything specified in the file will override the default configuration. Here is an example showing how to change the number of VMs created in the `cluster_boot` benchmark:
