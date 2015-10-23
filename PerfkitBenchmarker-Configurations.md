@@ -60,12 +60,22 @@ The metadata created by the `DefaultMetadataProvider` is now prefixed by the VM 
 
 ## Examples
 
-### Cross-Cloud iperf
+### Cross-Cloud Netperf
 ```
-iperf:
+netperf:
   vm_groups:
-    iperf_vm_1:
+    netperf_vm_1:
       cloud: AWS
-    iperf_vm_2:
+    netperf_vm_2:
       cloud: GCP
 ```
+### Multiple Iperf Runs
+benchmarks:
+  - iperf:
+      flags:
+        iperf_sending_thread_count: 1
+  - iperf:
+      flags:
+        iperf_sending_thread_count: 8
+```
+          
