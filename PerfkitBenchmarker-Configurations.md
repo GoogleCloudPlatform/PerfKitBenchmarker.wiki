@@ -64,9 +64,9 @@ The metadata created by the `DefaultMetadataProvider` is now prefixed by the VM 
 ```
 netperf:
   vm_groups:
-    netperf_vm_1:
+    vm_1:
       cloud: AWS
-    netperf_vm_2:
+    vm_2:
       cloud: GCP
 ```
 ### Multiple Iperf Runs
