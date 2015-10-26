@@ -101,3 +101,34 @@ benchmarks:
   - fio: {vm_groups: {default: {static_vms: [*vm2]}},
           flags: {against_device: True}}
 ```
+### Cross Zone Iperf
+```
+iperf:
+  vm_groups:
+    vm_1:
+      cloud: GCP
+      vm_spec:
+        GCP: 
+          zone: us-central1-b
+    vm_2:
+      cloud: GCP
+      vm_spec:
+        GCP: 
+          zone: europe-west1-d
+```
+### Fio on Local SSDs
+```
+fio:
+  vm_groups:
+    default:
+      cloud: AWS
+      vm_spec:
+        AWS:
+          machine_type: i2.2xlarge
+      disk_spec:
+        AWS:
+          disk_type: local
+          num_striped_disks: 2
+```
+
+   
