@@ -87,7 +87,7 @@ benchmarks:
 Testing against a mounted filesystem (under `/scratch`) for `vm1`, and against the disk directly (`/dev/sdb`) for `vm2`.
 
 ```
-static_fio_vms:
+my_static_vms:  # Any key is accepted here.
   - &vm1
     user_name: perfkit
     ssh_private_key: /absolute/path/to/key
