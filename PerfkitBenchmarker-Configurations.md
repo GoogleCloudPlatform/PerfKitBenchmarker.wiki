@@ -42,7 +42,7 @@ The most basic way to specify a configuration is to use the `--benchmark_config_
 ./pkb.py --benchmark_config_file=cluster_boot.yml --benchmarks=cluster_boot
 ```
 [cluster_boot.yml]
-```
+```{yaml}
 cluster_boot: 
   vm_groups:
     default:
@@ -61,7 +61,7 @@ The metadata created by the `DefaultMetadataProvider` is now prefixed by the VM 
 ## Examples
 
 ### Cross-Cloud `netperf`
-```
+```{yaml}
 netperf:
   vm_groups:
     vm_1:
@@ -73,7 +73,7 @@ netperf:
 
 Run `iperf` under the default configuration, once with a single client thread, once with 8:
 
-```
+```{yaml}
 benchmarks:
   - iperf:
       flags:
@@ -86,7 +86,7 @@ benchmarks:
 
 Testing against a mounted filesystem (under `/scratch`) for `vm1`, and against the disk directly (`/dev/sdb`) for `vm2`.
 
-```
+```{yaml}
 my_static_vms:  # Any key is accepted here.
   - &vm1
     user_name: perfkit
@@ -108,7 +108,7 @@ benchmarks:
           flags: {against_device: True}}
 ```
 ### Cross region `iperf`
-```
+```{yaml}
 iperf:
   vm_groups:
     vm_1:
@@ -123,7 +123,7 @@ iperf:
           zone: europe-west1-d
 ```
 ### `fio` using Local SSDs
-```
+```{yaml}
 fio:
   vm_groups:
     default:
