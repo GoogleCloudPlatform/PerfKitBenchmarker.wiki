@@ -60,7 +60,7 @@ The metadata created by the `DefaultMetadataProvider` is now prefixed by the VM 
 
 ## Examples
 
-### Cross-Cloud Netperf
+### Cross-Cloud `netperf`
 ```
 netperf:
   vm_groups:
@@ -69,7 +69,10 @@ netperf:
     vm_2:
       cloud: GCP
 ```
-### Multiple Iperf Runs
+### Multiple `iperf` runs
+
+Run `iperf` under the default configuration, once with a single client thread, once with 8:
+
 ```
 benchmarks:
   - iperf:
@@ -79,7 +82,10 @@ benchmarks:
       flags:
         iperf_sending_thread_count: 8
 ```
-### Fio with Static VMs
+### `fio` with Static VMs
+
+Testing against a mounted filesystem (under `/scratch`) for `vm1`, and against the disk directly (`/dev/sdb`) for `vm2`.
+
 ```
 static_fio_vms:
   - &vm1
@@ -101,7 +107,7 @@ benchmarks:
   - fio: {vm_groups: {default: {static_vms: [*vm2]}},
           flags: {against_device: True}}
 ```
-### Cross Zone Iperf
+### Cross region `iperf`
 ```
 iperf:
   vm_groups:
@@ -116,7 +122,7 @@ iperf:
         GCP: 
           zone: europe-west1-d
 ```
-### Fio on Local SSDs
+### `fio` using Local SSDs
 ```
 fio:
   vm_groups:
