@@ -14,6 +14,7 @@ The following are community discussion decks;
 * [Community meeting #3 - March 2015](https://docs.google.com/presentation/d/1UUeDGHorUYtnnwaDQBuTBeYtiEhk4zYuLkbupFkOPS8/edit?usp=sharing)
 * [Community meeting #4 - May 2015] (https://docs.google.com/presentation/d/1uHpgf3RUPUM2P7CcDm44aBlHJakjnCCDDBbc-9vbENo/edit?usp=sharing)
 * [Community meeting #5 - August 2015] (https://docs.google.com/presentation/d/1XLx3pnwAzI0XHohWxcNQbxnN91jcJXYSAPd6xFfD6Hw/edit?usp=sharing)
+* [Community meeting #6 - August 2015] (https://docs.google.com/presentation/d/1MkMPxYN1rgIPXy0576UUVGGnUIPaJavFnY1aWfJqh14/edit?usp=sharing)
 
 The following are talks on PerfKitBenchmarker
 * [PerfKitBenchmarker: A user perspective - Berkley IAP - March 2015] (https://drive.google.com/a/google.com/file/d/0B66A4foojMJtRzRoYjZDRXNDQnc/view)
