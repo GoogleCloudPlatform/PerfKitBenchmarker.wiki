@@ -1,5 +1,5 @@
 Governing Rules:
-* [Rules for how to run the community[ (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/wiki/Governing-Rules)
+* [Rules for how to run the community] (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/wiki/Governing-Rules)
 
 Discussion groups:
 * [Open GitHub issues] (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/issues/new)
