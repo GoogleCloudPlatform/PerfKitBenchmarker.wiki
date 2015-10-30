@@ -1,3 +1,6 @@
+Governing Rules:
+* [Rules for how to run the community[ (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/wiki/Governing-Rules)
+
 Discussion groups:
 * [Open GitHub issues] (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/issues/new)
 * [Join the PerfKitConnect group for email discussions](https://groups.google.com/forum/#!forum/perfkitconnect)
