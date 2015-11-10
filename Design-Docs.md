@@ -2,3 +2,4 @@
 - [PerfKitBenchmarker Docker Swarm Proposal - September 2015](https://docs.google.com/document/d/1XEmo8OGd7tJIwR89yDkUXeXB13zXfVNUaczveAmWSLY/edit?usp=sharing) - RFC
 - [PerfKitBenchmarker Configuration Changes - September 2015] (https://docs.google.com/document/d/1aklJassuyyjB7uQTUGiSVFdAn04KOPWZZZDHMFfMjfc/edit)
 - [PerfKitBenchmarker Disk Types Design - August 2015] (https://docs.google.com/document/d/10jWz9vSyVWIwBFwUP1mVpr-idCZl05TFt3VPjMcngy4/edit#heading=h.taxu16veib5j)
+- [PerfKitBenchmarker Updated Disk Types Design - V3 - November 2015] (https://docs.google.com/document/d/1vMECoGgAHIdI6m_zzvYfE2vp664u6oyYywijdXdB-LY/edit#heading=h.i8awrkbkmnco)
