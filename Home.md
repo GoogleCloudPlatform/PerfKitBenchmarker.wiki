@@ -11,5 +11,5 @@ FAQ / How Tos:
 Design Documents:
 * [Find the links here] (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/wiki/Design-Docs)
 
-The following are community links and presentations;
+Community Meeting Notes/Decks/Tech Talks:
 * [Find the community meeting notes/decks here] (https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/wiki/Community-Meeting-Notes-Decks)
