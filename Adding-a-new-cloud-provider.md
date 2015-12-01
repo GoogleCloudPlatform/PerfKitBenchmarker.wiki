@@ -194,3 +194,5 @@ Lastly, please update instructions in the toplevel *README.md* file to
 explain how to use `pkb.py` for the new cloud provider. This is
 especially important for required cloud-specific initialization such
 as setting up accounts and authentication.
+
+You may also want to update the [provider contact](https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/wiki/Provider-contacts) wiki page.
