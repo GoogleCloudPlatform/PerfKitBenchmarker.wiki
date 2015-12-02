@@ -1,19 +1,19 @@
 The governing rules for PerfKitBenchmaker (PKB) are inspired by the [Apache Group](http://www.apache.org/foundation/how-it-works.html) though they are not the same.  One similarity is PKB is run as a meritocracy.  The more contributions are made the more rights and responsibilities are earned.  
 
 There are five groups of people:
-1) Managers
-2) Committers
-3) Steering committee
-4) Contributors
-5) Users
+1. Managers
+2. Committers
+3. Steering committee
+4. Contributors
+5. Users
 
 Managers:
 Currently Google is designated as the manager to:
-1) Manage the repo.
-2) Maintain the mailing lists and groups.
-3) Schedule and plan community meetings.
-4) Add committers.
-5) Work with the community to maintain the steering committee.
+1. Manage the repo.
+2. Maintain the mailing lists and groups.
+3. Schedule and plan community meetings.
+4. Add committers.
+5. Work with the community to maintain the steering committee.
 
 Committers:
 Committers have write access to the GitHub repo and are responsible for doing code reviews to maintain a high quality bar.  They can also assign issues as well as close them out.
