@@ -18,7 +18,7 @@ Currently Google is designated as the manager to:
 Committers:
 Committers have write access to the GitHub repo and are responsible for doing code reviews to maintain a high quality bar.  They can also assign issues as well as close them out.
 
-As of December 2015 the follow are committers:
+As of December 2015 the following are committers:
 - Google (Cloud Performance team + Google Developer Relations)
 - Rackspace (meteorfox@)
 - Intel (mateusz-blaszkowski@)
@@ -27,6 +27,13 @@ New committers are nominated by existing committers and from contributors that h
 
 Steering committee:
 The steering committee is responsible to solving disagreements on what benchmarks are included in the standard_set, how the benchmarks in that set are run, how they are configured, and when to remove benchmarks.  This committee is only a the decider when the community thought a vote disagrees.  More on voting below.
+
+As of December 2015 the following is the Steering committee:
+- Daniel Sanchez @ MIT - sanchez@csail.mit.edu 
+- Christos Kozyraki @ Stanford/EPFL - kozyraki@stanford.edu 
+- Anthony F. Voellm @ Google
+
+A new steering committee is nominated on an annual basis.  Until a new committee is in place the existing one will continue to serve. The next committee will be nominate in February 2016.
 
 Contributors:
 Contributors are anyone submitting code to the repo for shared use.  They must sign the CLA as explained in the [CONTRIBUTING.md](https://github.com/GoogleCloudPlatform/PerfKitBenchmarker/blob/master/CONTRIBUTING.md) file.
@@ -37,4 +44,9 @@ Users:
 Users are anyone using PKB to measure performance.  We love users!  We hope you contribute your ideas and code.
 
 Voting:
-....
+Voting is an extremely important topic and it is the way we as a community decide.  Here is the way it works;
+- Any committer, steering committee, or manager and open a GitHub issue for a vote.
+- The Github issue must detail what is to be voted on: Addition of a benchmark, changes to a benchmark, resolution on a disagreement around design, etc.
+- Committers, Steering committee, and managers then have two weeks to +1, 0 (ignore), or -1 an issue.  At the end of two weeks the vote is tallied.
+- If the vote is positive the change is implemented.
+- If the vote is negative it goes to the Steering Committee to resolve.  Their vote is final.
