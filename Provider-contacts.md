@@ -9,5 +9,5 @@ This page is to maintain a list of the providers along with a contact for that p
 | digitalocean | voellm             |
 | gcp          | voellm             |
 | kubernetes   |mateusz-blaszkowski |
-| openstack    |mateusz-blaszkowski |
+| openstack    |kivio               |
 | rackspace    |meteorfox           |
