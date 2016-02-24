@@ -18,7 +18,9 @@ Currently Google is designated as the manager to:
 5. Work with the community to maintain the steering committee.
 
 ## Committers:
-Committers have write access to the GitHub repo and are responsible for doing code reviews to maintain a high quality bar.  They can also assign issues as well as close them out.
+Committers have write access to the GitHub repo. They hold the following responsibilities:
+- Doing code reviews to maintain a high quality bar. [More on merging pull requests.](#merging-pull-requests)
+- Assigning and closing issues.
 
 As of December 2015 the following are committers:
 - Google (Cloud Performance team + Google Developer Relations)
@@ -52,3 +54,7 @@ Voting is an extremely important topic and it is the way we as a community decid
 - Committers, Steering committee, and managers then have two weeks to +1, 0 (ignore), or -1 an issue.  At the end of two weeks the vote is tallied.
 - If the vote is positive the change is implemented.
 - If the vote is negative it goes to the Steering Committee to resolve.  Their vote is final.
+
+## Merging Pull Requests
+
+Each pull request (PR) should be reviewed by at least one committer who is not the PR author. After the author has signed the CLA, and the PR has received a "Looks Good To Me" (LGTM) comment from its reviewer, the PR may be merged. The one who merges the PR is typically the author (if the author is a committer) or the reviewer.
