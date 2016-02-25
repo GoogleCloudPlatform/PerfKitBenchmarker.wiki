@@ -57,4 +57,4 @@ Voting is an extremely important topic and it is the way we as a community decid
 
 ## Merging Pull Requests
 
-Each pull request (PR) should be reviewed by at least one committer who is not the PR author. After the author has signed the CLA, and the PR has received a "Looks Good To Me" (LGTM) comment from its reviewer, the PR may be merged. The one who merges the PR is typically the author (if the author is a committer) or the reviewer.
+Each pull request (PR) should be reviewed by at least one committer who is not the PR author. After the author has signed the CLA, and the PR has received a "Looks Good To Me" (LGTM) comment from its reviewer, the PR may be merged. Merging the pull request after the LGTM comment is the responsibility of the author if the author is a committer, and the reviewer otherwise. 
