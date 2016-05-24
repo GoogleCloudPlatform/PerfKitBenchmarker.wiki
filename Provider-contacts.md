@@ -3,11 +3,11 @@ This page is to maintain a list of the providers along with a contact for that p
 | Provider     | Github contact     |
 |--------------|--------------------|
 | alicloud     | hicrazyboy         |
-| aws          | voellm             |
-| azure        | voellm             |
+| aws          | ehankland, hildrum, noahl,  yuyantingzero |
+| azure        | ehankland, hildrum, noahl,  yuyantingzero            |
 | cloudstack   | syed               |
-| digitalocean | voellm             |
-| gcp          | voellm             |
+| digitalocean |ehankland, hildrum, noahl,  yuyantingzero         |
+| gcp          | ehankland, hildrum, noahl,  yuyantingzero             |
 | kubernetes   |mateusz-blaszkowski |
 | openstack    | kivio, meteorfox   |
 | rackspace    | meteorfox          |
