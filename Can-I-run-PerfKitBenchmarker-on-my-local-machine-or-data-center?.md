@@ -1,4 +1,4 @@
-Yes you can use what is called "static machines".  Static machine were added to allow any machine with SSH access to be benchmarked by PKB.  You can run on static machines with or with installing software.
+Yes you can use what is called "static machines".  Static machine were added to allow any machine with SSH access to be benchmarked by PKB.  You can run on static machines with or without installing software.
 
 The README.md file has some examples of use.  You can also mix static and provisioned machines.
 
