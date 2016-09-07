@@ -13,13 +13,13 @@ Siberia.json file:
         "ip_address": "192.168.1.100",
         "user_name": "connormccoy",
         "keyfile_path": "/home/connormccoy/.ssh/google_compute_engine",
-        "internal_ip": "10.240.223.37",
+        "internal_ip": "10.240.223.37"
       },
       {
         "ip_address": "192.168.1.101",
         "user_name": "connormccoy",
         "keyfile_path": "/home/connormccoy/.ssh/google_compute_engine",
-        "internal_ip": "10.240.234.189",
+        "internal_ip": "10.240.234.189"
       }
     ]
 
