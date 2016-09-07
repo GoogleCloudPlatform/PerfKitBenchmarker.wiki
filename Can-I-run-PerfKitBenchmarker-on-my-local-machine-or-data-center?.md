@@ -29,7 +29,7 @@ There are other options you can specify like installing software (or not), using
 
 The full list of options:
 
-    ip_address: The ip address of the vm.
+          ip_address: The ip address of the vm.
           user_name: The username of the vm that the keyfile corresponds to.
           keyfile_path: The absolute path of the private keyfile for the vm.
           internal_ip: The internal ip address of the vm.
