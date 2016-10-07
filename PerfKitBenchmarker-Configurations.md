@@ -4,18 +4,25 @@ A configuration describes the resources necessary to run a benchmark as well as 
 ## Structure of a Configuration File
 Configuration files are written in [YAML](http://www.yaml.org/), and are for the most part just nested dictionaries. At each level of the configuration, there are a set of keys which are allowed:
 * Valid top level keys:
+    * `flags`: A YAML dictionary with overrides for default flag values. These are applied to all configs.
+      Config level flags take precedence over top level flags.
     * `benchmarks`: A YAML array of dictionaries mapping benchmark names to their
       configs. This also determines which benchmarks to run.
     * `*any_benchmark_name*`: If the `benchmarks` key is not specified, then
       specifying a benchmark name mapped to a config will override
       that benchmark's default configuration in the event that that
       benchmark is run.
-    * Any keys not listed above are allowed, but will not affect PKB.
+    * Any keys not listed above are allowed, but will not affect PKB unless they are mapped to configs with
+      the `name` key. This allows for named benchmark configs - see below for an example.
 * Valid config keys:
     * `vm_groups`: A YAML dictionary mapping the names of VM groups to the groups
       themselves. These names can be any string.
     * `description`: A description of the benchmark.
+    * `name`: The name of the benchmark.
     * `flags`: A YAML dictionary with overrides for default flag values.
+    * `flag_matrix`: The name of the flag matrix to run with.
+    * `flag_matrix_defs`: A YAML dictionary mapping names to flag matrices. Each flag matrix is itself a dictionary mapping flag names to lists of values. See the flag matrix section below for more information.
+    * `flag_matrix_filters`: A YAML dictionary mapping names to filters. Each filter is a string that when evaluated in python either returns true or false depending on the values of the flag settings. See the flag matrix section below for more information. 
 * Valid VM group keys:
     * `vm_spec`: A YAML dictionary mapping names of clouds (e.g. AWS) to the
       actual VM spec.
@@ -58,7 +65,40 @@ Finally, any other flags which the user specifies on the command line have the h
 Result metadata has been slightly modified as part of the configuration change (unless the VM group's name is 'default', in which case there is no change).
 The metadata created by the `DefaultMetadataProvider` is now prefixed by the VM group name. For example, if a VM group's name is 'workers', then all samples will contain `workers_machine_type`, `workers_cloud`, and `workers_zone` metadata. This change was made to enable benchmarks with heterogeneous VM groups.
 
-## Examples
+## Named Configs
+Named configs allow multiple configs for the same benchmark to be present within the same config file.
+
+```{yaml}
+cluster_boot_5:
+  name: cluster_boot
+  vm_groups:
+    default:
+      vm_count: 5
+cluster_boot_10:
+  name: cluster_boot
+  vm_groups:
+    default:
+      vm_count: 10
+```
+
+## Flag Matrices
+
+Flag matrices allow configs to express multiple settings for any number of flags. PKB will run once for each combination of flag settings. If a filter for a flag matrix is present, then PKB will only run with a particular combination if the filter evaluates to true.
+
+Here's a cross zone netperf config:
+```{yaml}
+netperf:
+  flag_matrix: cross_zone
+  flag_matrix_filters:
+    cross_zone: "zones < extra_zones"
+  flag_matrix_defs:
+    cross_zone:
+      zones: [us-central1-a, europe-west1-d, asia-east1-c]
+      extra_zones: [us-central1-a, europe-west1-d, asia-east1-c]
+      machine_type: [n1-standard-2, n1-standard-8]
+```
+This would run netperf once for each pair of zones (no self pairs) for each of the machine types specified.
+## General Examples
 
 ### Cross-Cloud `netperf`
 ```{yaml}
